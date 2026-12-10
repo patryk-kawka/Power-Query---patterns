@@ -1,4 +1,3 @@
-# Wymusza rozpoznawanie plików .pq jako Power Query (język M) i poprawne kolorowanie składni na GitHubie
 *.pq linguist-language=PowerQuery
 *.pq linguist-detectable=true
 * text=auto
